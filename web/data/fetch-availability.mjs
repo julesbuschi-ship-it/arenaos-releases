@@ -16,7 +16,7 @@ if (!TOKEN && process.env.BEDS24_REFRESH_TOKEN) {
 if (!TOKEN) { console.error('BEDS24_TOKEN ou BEDS24_REFRESH_TOKEN manquant'); process.exit(1); }
 
 const PROP = 353488;
-const ROOMS = { 729093: 'double', 729374: 'twin', 729272: 'triple', 729275: 'quadruple' };
+const ROOMS = { 729093: 'double', 729374: 'twin', 729272: 'triple', 729275: 'quadruple', 778066: 'eco' };
 const DAYS = 60;
 const OUT = new URL('./availability.json', import.meta.url);
 
